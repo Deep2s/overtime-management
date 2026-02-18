@@ -69,8 +69,8 @@ export function Schedule() {
 
 
     return (
-        <Layout className="px-4 sm:px-6 pt-0 md:pt-0 pb-2 md:gap-4 overflow-hidden">
-            <div className="flex flex-col lg:flex-row gap-6 h-[calc(100vh-6rem)]">
+        <Layout className="px-6 sm:px-8 pt-4 pb-4 overflow-hidden">
+            <div className="flex flex-col lg:flex-row gap-8 h-[calc(100vh-6rem)]">
                 {/* Left Sidebar - Contact List */}
                 <div className="w-full lg:w-64 flex-shrink-0 flex flex-col gap-4 h-full overflow-hidden">
                     <div className="relative flex-shrink-0">
